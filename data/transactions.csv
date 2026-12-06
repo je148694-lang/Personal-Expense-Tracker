@@ -1,0 +1,61 @@
+transaction_id,type,amount,category,date,description
+1,Expense,2395,Food,2026-10-25,Lunch
+2,Expense,2474,Healthcare,2026-11-25,Doctor visit
+3,Expense,2236,Food,2026-10-03,Snacks
+4,Expense,4265,Travel,2026-10-08,Cab ride
+5,Expense,2501,Entertainment,2026-11-02,Movie
+6,Income,16867,Salary,2026-11-29,Monthly salary
+7,Expense,4819,Food,2026-10-22,Lunch
+8,Expense,4853,Education,2026-11-09,Stationery
+9,Expense,4612,Healthcare,2026-10-19,Medicine
+10,Expense,4538,Bills,2026-11-14,Electricity bill
+11,Expense,918,Healthcare,2026-11-18,Doctor visit
+12,Income,26083,Freelance,2026-11-01,Project payment
+13,Expense,2173,Travel,2026-10-27,Train ticket
+14,Income,17743,Salary,2026-11-10,Monthly salary
+15,Income,14863,Freelance,2026-11-15,Project payment
+16,Income,3093,Salary,2026-10-07,Monthly salary
+17,Expense,1328,Education,2026-10-01,Stationery
+18,Expense,3005,Healthcare,2026-11-19,Medicine
+19,Expense,167,Travel,2026-11-11,Bus fare
+20,Income,7503,Salary,2026-11-25,Monthly salary
+21,Expense,3102,Food,2026-11-09,Dinner
+22,Expense,3428,Travel,2026-10-03,Cab ride
+23,Income,14448,Freelance,2026-10-22,Freelance work
+24,Income,19753,Freelance,2026-10-05,Project payment
+25,Income,5060,Freelance,2026-10-31,Project payment
+26,Expense,4394,Entertainment,2026-11-06,Subscription
+27,Expense,3295,Food,2026-10-31,Snacks
+28,Income,14463,Salary,2026-11-12,Monthly salary
+29,Income,5042,Salary,2026-10-23,Monthly salary
+30,Expense,3397,Education,2026-11-24,Books
+31,Income,16918,Salary,2026-10-23,Monthly salary
+32,Income,7424,Salary,2026-10-08,Monthly salary
+33,Expense,490,Education,2026-10-03,Stationery
+34,Expense,2079,Entertainment,2026-11-11,Movie
+35,Income,23510,Salary,2026-11-23,Monthly salary
+36,Expense,1549,Entertainment,2026-10-21,Movie
+37,Expense,4033,Food,2026-11-27,Lunch
+38,Income,11355,Salary,2026-10-14,Monthly salary
+39,Income,20617,Salary,2026-10-08,Monthly salary
+40,Income,19437,Salary,2026-10-12,Monthly salary
+41,Income,26435,Salary,2026-10-21,Monthly salary
+42,Expense,4041,Bills,2026-11-30,Internet bill
+43,Expense,1897,Entertainment,2026-11-11,Subscription
+44,Expense,2685,Shopping,2026-10-20,Shoes
+45,Expense,324,Shopping,2026-11-27,Shoes
+46,Expense,1501,Healthcare,2026-10-02,Medicine
+47,Expense,240,Travel,2026-11-09,Cab ride
+48,Expense,561,Education,2026-11-02,Course fee
+49,Expense,4385,Bills,2026-11-14,Internet bill
+50,Expense,413,Healthcare,2026-11-29,Doctor visit
+51,Income,23697,Salary,2026-11-01,Monthly salary
+52,Expense,2233,Shopping,2026-11-04,Clothes
+53,Expense,2727,Bills,2026-10-13,Internet bill
+54,Expense,2494,Bills,2026-12-04,Internet bill
+55,Expense,1285,Travel,2026-10-27,Bus fare
+56,Expense,1761,Travel,2026-11-24,Bus fare
+57,Expense,1251,Shopping,2026-10-02,Shoes
+58,Expense,3851,Shopping,2026-11-16,Shoes
+59,Expense,3565,Travel,2026-10-30,Train ticket
+60,Expense,3695,Healthcare,2026-11-11,Medicine

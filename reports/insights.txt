@@ -1,0 +1,16 @@
+PERSONAL EXPENSE ANALYSIS
+=========================
+
+Average Expense: Rs.2560.00
+Highest Expense: Rs.4853.00
+Lowest Expense: Rs.167.00
+Standard Deviation: Rs.1391.19
+
+CATEGORY-WISE SPENDING
+Bills: Rs.18185.00
+Education: Rs.10629.00
+Entertainment: Rs.12420.00
+Food: Rs.19880.00
+Healthcare: Rs.16618.00
+Shopping: Rs.10344.00
+Travel: Rs.16884.00
